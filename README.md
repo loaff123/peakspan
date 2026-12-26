@@ -1,5 +1,7 @@
 # PeakSpan
 
+[Open the interactive steel example](https://loaff123.github.io/peakspan/) · [在线体验](https://loaff123.github.io/peakspan/)
+
 The highest 15-minute reading at a steel mill occurred in November. The battery size needed to hold grid demand to 400 kW was set by a January shift. PeakSpan finds that interval, shows how much energy could be recovered between peaks, and exports a replayable schedule.
 
 [简体中文](#简体中文) · [Method and results](REPORT.md) · [Verification plan](ACCEPTANCE.md)
