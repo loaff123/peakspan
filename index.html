@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self'; style-src 'self' 'unsafe-inline'; img-src data:; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>PeakSpan · Battery sizing</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wrap flex">
+<div class="brand"><svg viewBox="0 0 48 34" width="44" height="32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="5"><path d="M2 28H12V16H22V5H33V23H46"/><path d="M2 12H46" stroke="#d96832" stroke-width="3"/></svg>PeakSpan</div>
+<div class="actions"><span class="local" data-cn="文件在本机处理">Local file processing</span><button id="lang" lang="zh-CN">简体中文</button></div>
+</div></header>
+<main class="wrap">
+<div class="flex title">
+<div><h1 data-cn="工业用电削峰">Industrial peak shaving</h1>
+<p id="source"></p></div>
+<div class="actions"><button class="plain" id="reset" data-cn="载入钢厂示例">Steel example</button><input type="file" id="file" accept=".csv" hidden><button class="solid" id="import" data-cn="导入电表 CSV">Import meter CSV</button></div>
+</div>
+<div class="layout">
+<aside>
+<div class="flex"><h2 data-cn="电池假设">Battery setup</h2><button id="defaults" class="plain" data-cn="重置">Reset</button></div>
+<div class="form">
+<label><span data-cn="电网功率上限">Grid target</span><span class="field"><input type="number" id="capW" step="0.001" min="0" max="5000" value="400" required> kW</span></label>
+<label><span data-cn="双向交流功率">AC power each way</span><span class="field"><input type="number" id="powerW" step="0.001" min="0" max="5000" value="250" required> kW</span></label>
+<label class="wide"><span data-cn="直流可用容量">Usable DC storage</span><span class="field"><input type="number" id="capacityWh" step="0.001" min="0" max="1000000" value="500" required> kWh</span></label>
+<div class="pair">
+<label><span data-cn="充电效率">Charge eff.</span><span class="field"><input type="number" id="chargePct" step="1" min="50" max="100" value="95" required> %</span></label>
+<label><span data-cn="放电效率">Discharge eff.</span><span class="field"><input type="number" id="dischargePct" step="1" min="50" max="100" value="95" required> %</span></label>
+</div></div>
+<div id="bestBox" hidden>
+<div data-cn="当前电池的最低可行上限">Lowest cap with this battery</div>
+<strong id="best"></strong>
+<button id="apply" data-cn="改用最低上限 →">Use this cap →</button>
+<div id="bound"></div>
+</div>
+<details><summary data-cn="怎样准备电表文件">Meter file format</summary>
+<p data-cn="UTF-8 CSV，表头 end,wh。每行是连续 15 分钟的结束时刻和整数瓦时，使用无夏令时跳变的时钟。">UTF-8 CSV with end,wh columns. Consecutive 15-minute interval ends and whole watt-hours on a fixed clock.</p>
+<pre>end,wh
+2026-01-01T00:15,500
+2026-01-01T00:30,0</pre>
+<a href="steel.csv" download data-cn="下载示例数据">Download meter example</a></details>
+</aside>
+<section aria-label="Analysis / 分析">
+<p role="alert" id="error" hidden></p>
+<div id="output" hidden>
+<div class="headline" role="status">
+<div><span data-cn="原始用电峰值">Original peak</span><strong id="peak"></strong></div>
+<div><span data-cn="目标所需最小容量">Storage needed at target</span><strong id="required"></strong></div>
+<div><span data-cn="选定容量是否足够">Battery fit</span><strong id="fit"></strong></div>
+</div>
+<p id="reason"></p>
+<div class="plot">
+<div class="flex"><h2 id="chartTitle"></h2><div class="switch"><button id="span" data-cn="关键时段">Critical span</button><button id="spike" data-cn="最高读数">Peak reading</button></div></div>
+<div class="flex chartMeta"><span id="dates"></span><span id="mode"></span></div>
+<div class="pager" hidden id="pager"><button id="prev" data-cn="← 上一段">← Previous</button><span id="window"></span><button id="next" data-cn="下一段 →">Next →</button></div>
+<div class="legend"><span data-cn="负荷">Load</span><span data-cn="电网取电">Grid</span><span data-cn="储能量">Stored</span></div>
+<div id="chart" aria-hidden="true"></div>
+<input type="range" id="cursor" min="0" max="1" step="1" aria-label="Interval / 选择时段">
+<div id="readout" aria-live="polite"></div>
+</div>
+<div class="flex export"><p id="exportNote"></p><button class="solid" id="save" data-cn="导出模拟调度 ↓">Export dispatch ↓</button></div>
+<div class="comparison">
+<h2 data-cn="容量估算对比">What a single peak misses</h2>
+<p id="comparisonText"></p><div id="bars"></div>
+</div></div></section>
+</div>
+<footer><p data-cn="电池调度为历史回算。假设负荷周期重复、期初期末储能量一致。未计电费、老化或预测误差，不能用于控制设备。">Historical simulation with a repeating load and matching opening and closing storage. No tariffs, ageing or forecast error. Never use this schedule for equipment control.</p>
+<div><a href="https://github.com/loaff123/peakspan" data-cn="源码和验证">Source &amp; validation</a> · <a href="https://doi.org/10.24432/C52G8C" data-cn="数据来源">Meter source</a></div>
+<p data-cn="示例数据改编自 UCI Steel Industry Energy Consumption，Sathishkumar V E、Changsun Shin 和 Yongyun Cho。假设 Usage_kWh 是每 15 分钟的能量，转换为瓦时并调整日末标签。">Example adapted from UCI Steel Industry Energy Consumption by Sathishkumar V E, Changsun Shin and Yongyun Cho. Usage_kWh is treated as energy per 15 minutes, converted to Wh with normalized midnight labels.</p>
+<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></footer>
+</main><script type="module" src="app.mjs"></script>
+</body></html>

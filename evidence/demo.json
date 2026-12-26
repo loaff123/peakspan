@@ -1,0 +1,39 @@
+{
+  "intervals": 35040,
+  "peakW": 628720,
+  "bestW": 396567,
+  "needWh": 499992.31447368424,
+  "binding": [
+    "2018-01-18T10:00",
+    "2018-01-18T20:45"
+  ],
+  "bindingWraps": false,
+  "scale": 38000,
+  "oneWattLower": {
+    "kind": "finite",
+    "ticks": 19000092100,
+    "needWh": 500002.4236842105,
+    "start": 1672,
+    "length": 43
+  },
+  "requestedW": 400000,
+  "target": {
+    "kind": "finite",
+    "ticks": 17700054000,
+    "needWh": 465790.8947368421,
+    "start": 1672,
+    "length": 43
+  },
+  "targetSpan": [
+    "2018-01-18T10:00",
+    "2018-01-18T20:45"
+  ],
+  "targetWraps": false,
+  "configuredWh": 500000,
+  "targetFits": true,
+  "targetSchedule": "within capacity",
+  "totalsForW": 396567,
+  "chargeWh": 27885011.35734072,
+  "dischargeWh": 25166222.75,
+  "lossWh": 2718788.6073407196
+}

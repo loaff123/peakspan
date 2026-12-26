@@ -1,0 +1,1009 @@
+{
+  "counts": {
+    "finite": 52,
+    "singleMiss": 49,
+    "longestMiss": 39,
+    "episodeMiss": 32,
+    "episodeTie": 20
+  },
+  "sortedMidnight": {
+    "bestW": 396567,
+    "needWh": 465790.8947368421,
+    "start": 1673
+  },
+  "lossless": {
+    "bestW": 390150,
+    "needWh": 404490,
+    "start": 1672
+  },
+  "rows": [
+    {
+      "period": "year",
+      "capW": 380000,
+      "peakW": 628720,
+      "bestW": 396567,
+      "singleWh": 65452.63157894737,
+      "episodeWh": 479684.2105263158,
+      "longestWh": 479684.2105263158,
+      "target": {
+        "kind": "finite",
+        "ticks": 25368445000,
+        "needWh": 667590.6578947369,
+        "start": 1672,
+        "length": 43
+      },
+      "singleAchievedW": 517160,
+      "episodeAchievedW": 398593,
+      "longestAchievedW": 398593
+    },
+    {
+      "period": "year",
+      "capW": 400000,
+      "peakW": 628720,
+      "bestW": 396567,
+      "singleWh": 60189.47368421053,
+      "episodeWh": 384778.94736842107,
+      "longestWh": 384778.94736842107,
+      "target": {
+        "kind": "finite",
+        "ticks": 17700054000,
+        "needWh": 465790.8947368421,
+        "start": 1672,
+        "length": 43
+      },
+      "singleAchievedW": 520017,
+      "episodeAchievedW": 408227,
+      "longestAchievedW": 408227
+    },
+    {
+      "period": "year",
+      "capW": 420000,
+      "peakW": 628720,
+      "bestW": 396567,
+      "singleWh": 54926.31578947369,
+      "episodeWh": 268315.7894736842,
+      "longestWh": 215905.26315789475,
+      "target": {
+        "kind": "finite",
+        "ticks": 11423238000,
+        "needWh": 300611.5263157895,
+        "start": 2933,
+        "length": 16
+      },
+      "singleAchievedW": 522874,
+      "episodeAchievedW": 427718,
+      "longestAchievedW": 444895
+    },
+    {
+      "period": "year",
+      "capW": 460000,
+      "peakW": 628720,
+      "bestW": 396567,
+      "singleWh": 44400,
+      "episodeWh": 184105.26315789475,
+      "longestWh": 184105.26315789475,
+      "target": {
+        "kind": "finite",
+        "ticks": 6996000000,
+        "needWh": 184105.26315789475,
+        "start": 1672,
+        "length": 8
+      },
+      "singleAchievedW": 528652,
+      "episodeAchievedW": 460000,
+      "longestAchievedW": 460000
+    },
+    {
+      "period": "month1",
+      "capW": 380000,
+      "peakW": 612560,
+      "bestW": 396567,
+      "singleWh": 61200,
+      "episodeWh": 479684.2105263158,
+      "longestWh": 479684.2105263158,
+      "target": {
+        "kind": "finite",
+        "ticks": 25368445000,
+        "needWh": 667590.6578947369,
+        "start": 1672,
+        "length": 43
+      },
+      "singleAchievedW": 519469,
+      "episodeAchievedW": 398593,
+      "longestAchievedW": 398593
+    },
+    {
+      "period": "month1",
+      "capW": 400000,
+      "peakW": 612560,
+      "bestW": 396567,
+      "singleWh": 55936.84210526316,
+      "episodeWh": 384778.94736842107,
+      "longestWh": 384778.94736842107,
+      "target": {
+        "kind": "finite",
+        "ticks": 17700054000,
+        "needWh": 465790.8947368421,
+        "start": 1672,
+        "length": 43
+      },
+      "singleAchievedW": 522326,
+      "episodeAchievedW": 408227,
+      "longestAchievedW": 408227
+    },
+    {
+      "period": "month1",
+      "capW": 420000,
+      "peakW": 612560,
+      "bestW": 396567,
+      "singleWh": 50673.68421052631,
+      "episodeWh": 268315.7894736842,
+      "longestWh": 215905.26315789475,
+      "target": {
+        "kind": "finite",
+        "ticks": 11423238000,
+        "needWh": 300611.5263157895,
+        "start": 2933,
+        "length": 16
+      },
+      "singleAchievedW": 525198,
+      "episodeAchievedW": 427718,
+      "longestAchievedW": 444895
+    },
+    {
+      "period": "month1",
+      "capW": 460000,
+      "peakW": 612560,
+      "bestW": 396567,
+      "singleWh": 40147.36842105263,
+      "episodeWh": 184105.26315789475,
+      "longestWh": 184105.26315789475,
+      "target": {
+        "kind": "finite",
+        "ticks": 6996000000,
+        "needWh": 184105.26315789475,
+        "start": 1672,
+        "length": 8
+      },
+      "singleAchievedW": 530992,
+      "episodeAchievedW": 460000,
+      "longestAchievedW": 460000
+    },
+    {
+      "period": "month2",
+      "capW": 380000,
+      "peakW": 582040,
+      "bestW": 346614,
+      "singleWh": 53168.42105263158,
+      "episodeWh": 294463.15789473685,
+      "longestWh": 294463.15789473685,
+      "target": {
+        "kind": "finite",
+        "ticks": 11189600000,
+        "needWh": 294463.15789473685,
+        "start": 514,
+        "length": 14
+      },
+      "singleAchievedW": 458390,
+      "episodeAchievedW": 380000,
+      "longestAchievedW": 380000
+    },
+    {
+      "period": "month2",
+      "capW": 400000,
+      "peakW": 582040,
+      "bestW": 346614,
+      "singleWh": 47905.26315789474,
+      "episodeWh": 183957.8947368421,
+      "longestWh": 183957.8947368421,
+      "target": {
+        "kind": "finite",
+        "ticks": 8403601000,
+        "needWh": 221147.3947368421,
+        "start": 514,
+        "length": 14
+      },
+      "singleAchievedW": 463426,
+      "episodeAchievedW": 410166,
+      "longestAchievedW": 410166
+    },
+    {
+      "period": "month2",
+      "capW": 420000,
+      "peakW": 582040,
+      "bestW": 346614,
+      "singleWh": 42642.10526315789,
+      "episodeWh": 124631.57894736843,
+      "longestWh": 124631.57894736843,
+      "target": {
+        "kind": "finite",
+        "ticks": 5739265000,
+        "needWh": 151033.2894736842,
+        "start": 515,
+        "length": 13
+      },
+      "singleAchievedW": 468550,
+      "episodeAchievedW": 427895,
+      "longestAchievedW": 427895
+    },
+    {
+      "period": "month2",
+      "capW": 460000,
+      "peakW": 582040,
+      "bestW": 346614,
+      "singleWh": 32115.78947368421,
+      "episodeWh": 51473.68421052631,
+      "longestWh": 51473.68421052631,
+      "target": {
+        "kind": "finite",
+        "ticks": 1956000000,
+        "needWh": 51473.68421052631,
+        "start": 1094,
+        "length": 4
+      },
+      "singleAchievedW": 478801,
+      "episodeAchievedW": 460000,
+      "longestAchievedW": 460000
+    },
+    {
+      "period": "month3",
+      "capW": 380000,
+      "peakW": 605240,
+      "bestW": 355240,
+      "singleWh": 59273.68421052631,
+      "episodeWh": 227831.57894736843,
+      "longestWh": 227831.57894736843,
+      "target": {
+        "kind": "finite",
+        "ticks": 11067964000,
+        "needWh": 291262.2105263158,
+        "start": 2145,
+        "length": 15
+      },
+      "singleAchievedW": 468162,
+      "episodeAchievedW": 396464,
+      "longestAchievedW": 396464
+    },
+    {
+      "period": "month3",
+      "capW": 400000,
+      "peakW": 605240,
+      "bestW": 355240,
+      "singleWh": 54010.52631578947,
+      "episodeWh": 185726.31578947368,
+      "longestWh": 185726.31578947368,
+      "target": {
+        "kind": "finite",
+        "ticks": 8140894000,
+        "needWh": 214234.05263157896,
+        "start": 2145,
+        "length": 15
+      },
+      "singleAchievedW": 471550,
+      "episodeAchievedW": 407415,
+      "longestAchievedW": 407415
+    },
+    {
+      "period": "month3",
+      "capW": 420000,
+      "peakW": 605240,
+      "bestW": 355240,
+      "singleWh": 48747.36842105263,
+      "episodeWh": 144589.47368421053,
+      "longestWh": 144589.47368421053,
+      "target": {
+        "kind": "finite",
+        "ticks": 5494400000,
+        "needWh": 144589.47368421053,
+        "start": 2146,
+        "length": 7
+      },
+      "singleAchievedW": 476450,
+      "episodeAchievedW": 420000,
+      "longestAchievedW": 420000
+    },
+    {
+      "period": "month3",
+      "capW": 460000,
+      "peakW": 605240,
+      "bestW": 355240,
+      "singleWh": 38221.05263157895,
+      "episodeWh": 66063.15789473684,
+      "longestWh": 66063.15789473684,
+      "target": {
+        "kind": "finite",
+        "ticks": 2734153000,
+        "needWh": 71951.3947368421,
+        "start": 2146,
+        "length": 6
+      },
+      "singleAchievedW": 486450,
+      "episodeAchievedW": 463791,
+      "longestAchievedW": 463791
+    },
+    {
+      "period": "month4",
+      "capW": 380000,
+      "peakW": 556120,
+      "bestW": 306120,
+      "singleWh": 46347.36842105263,
+      "episodeWh": 110684.21052631579,
+      "longestWh": 110684.21052631579,
+      "target": {
+        "kind": "finite",
+        "ticks": 5688185000,
+        "needWh": 149689.07894736843,
+        "start": 2433,
+        "length": 15
+      },
+      "singleAchievedW": 428896,
+      "episodeAchievedW": 391666,
+      "longestAchievedW": 391666
+    },
+    {
+      "period": "month4",
+      "capW": 400000,
+      "peakW": 556120,
+      "bestW": 306120,
+      "singleWh": 41084.21052631579,
+      "episodeWh": 84368.42105263157,
+      "longestWh": 84368.42105263157,
+      "target": {
+        "kind": "finite",
+        "ticks": 3305513000,
+        "needWh": 86987.18421052632,
+        "start": 2437,
+        "length": 11
+      },
+      "singleAchievedW": 432896,
+      "episodeAchievedW": 401026,
+      "longestAchievedW": 401026
+    },
+    {
+      "period": "month4",
+      "capW": 420000,
+      "peakW": 556120,
+      "bestW": 306120,
+      "singleWh": 35821.05263157895,
+      "episodeWh": 58052.63157894737,
+      "longestWh": 58052.63157894737,
+      "target": {
+        "kind": "finite",
+        "ticks": 2206000000,
+        "needWh": 58052.63157894737,
+        "start": 1665,
+        "length": 5
+      },
+      "singleAchievedW": 436896,
+      "episodeAchievedW": 420000,
+      "longestAchievedW": 420000
+    },
+    {
+      "period": "month4",
+      "capW": 460000,
+      "peakW": 556120,
+      "bestW": 306120,
+      "singleWh": 25294.736842105263,
+      "episodeWh": 25294.736842105263,
+      "longestWh": 22515.78947368421,
+      "target": {
+        "kind": "finite",
+        "ticks": 961200000,
+        "needWh": 25294.736842105263,
+        "start": 2819,
+        "length": 1
+      },
+      "singleAchievedW": 459999,
+      "episodeAchievedW": 459999,
+      "longestAchievedW": 470560
+    },
+    {
+      "period": "month5",
+      "capW": 380000,
+      "peakW": 560160,
+      "bestW": 337588,
+      "singleWh": 47410.52631578947,
+      "episodeWh": 157336.84210526315,
+      "longestWh": 157336.84210526315,
+      "target": {
+        "kind": "finite",
+        "ticks": 7913800000,
+        "needWh": 208257.8947368421,
+        "start": 2165,
+        "length": 16
+      },
+      "singleAchievedW": 439699,
+      "episodeAchievedW": 392474,
+      "longestAchievedW": 392474
+    },
+    {
+      "period": "month5",
+      "capW": 400000,
+      "peakW": 560160,
+      "bestW": 337588,
+      "singleWh": 42147.36842105263,
+      "episodeWh": 109063.15789473684,
+      "longestWh": 92894.73684210527,
+      "target": {
+        "kind": "finite",
+        "ticks": 4831300000,
+        "needWh": 127139.47368421052,
+        "start": 2166,
+        "length": 15
+      },
+      "singleAchievedW": 444110,
+      "episodeAchievedW": 406949,
+      "longestAchievedW": 414767
+    },
+    {
+      "period": "month5",
+      "capW": 420000,
+      "peakW": 560160,
+      "bestW": 337588,
+      "singleWh": 36884.21052631579,
+      "episodeWh": 71768.42105263157,
+      "longestWh": 71768.42105263157,
+      "target": {
+        "kind": "finite",
+        "ticks": 3122352000,
+        "needWh": 82167.15789473684,
+        "start": 707,
+        "length": 8
+      },
+      "singleAchievedW": 449234,
+      "episodeAchievedW": 425127,
+      "longestAchievedW": 425127
+    },
+    {
+      "period": "month5",
+      "capW": 460000,
+      "peakW": 560160,
+      "bestW": 337588,
+      "singleWh": 26357.894736842107,
+      "episodeWh": 26357.894736842107,
+      "longestWh": 21831.57894736842,
+      "target": {
+        "kind": "finite",
+        "ticks": 1001600000,
+        "needWh": 26357.894736842107,
+        "start": 714,
+        "length": 1
+      },
+      "singleAchievedW": 460000,
+      "episodeAchievedW": 460000,
+      "longestAchievedW": 477199
+    },
+    {
+      "period": "month6",
+      "capW": 380000,
+      "peakW": 535400,
+      "bestW": 307856,
+      "singleWh": 40894.73684210526,
+      "episodeWh": 71778.94736842105,
+      "longestWh": 32757.894736842107,
+      "target": {
+        "kind": "finite",
+        "ticks": 3717784000,
+        "needWh": 97836.42105263157,
+        "start": 545,
+        "length": 6
+      },
+      "singleAchievedW": 419120,
+      "episodeAchievedW": 397058,
+      "longestAchievedW": 429427
+    },
+    {
+      "period": "month6",
+      "capW": 400000,
+      "peakW": 535400,
+      "bestW": 307856,
+      "singleWh": 35631.57894736842,
+      "episodeWh": 55989.47368421053,
+      "longestWh": 55989.47368421053,
+      "target": {
+        "kind": "finite",
+        "ticks": 2556784000,
+        "needWh": 67283.78947368421,
+        "start": 545,
+        "length": 6
+      },
+      "singleAchievedW": 425787,
+      "episodeAchievedW": 407394,
+      "longestAchievedW": 407394
+    },
+    {
+      "period": "month6",
+      "capW": 420000,
+      "peakW": 535400,
+      "bestW": 307856,
+      "singleWh": 30368.42105263158,
+      "episodeWh": 40200,
+      "longestWh": 40200,
+      "target": {
+        "kind": "finite",
+        "ticks": 1527600000,
+        "needWh": 40200,
+        "start": 545,
+        "length": 3
+      },
+      "singleAchievedW": 432453,
+      "episodeAchievedW": 420000,
+      "longestAchievedW": 420000
+    },
+    {
+      "period": "month6",
+      "capW": 460000,
+      "peakW": 535400,
+      "bestW": 307856,
+      "singleWh": 19842.105263157893,
+      "episodeWh": 19842.105263157893,
+      "longestWh": 12315.78947368421,
+      "target": {
+        "kind": "finite",
+        "ticks": 754000000,
+        "needWh": 19842.105263157893,
+        "start": 1004,
+        "length": 1
+      },
+      "singleAchievedW": 459997,
+      "episodeAchievedW": 459997,
+      "longestAchievedW": 488600
+    },
+    {
+      "period": "month7",
+      "capW": 380000,
+      "peakW": 486720,
+      "bestW": 312139,
+      "singleWh": 28084.21052631579,
+      "episodeWh": 58484.21052631579,
+      "longestWh": 45000,
+      "target": {
+        "kind": "finite",
+        "ticks": 3787049000,
+        "needWh": 99659.18421052632,
+        "start": 513,
+        "length": 15
+      },
+      "singleAchievedW": 424639,
+      "episodeAchievedW": 392671,
+      "longestAchievedW": 398556
+    },
+    {
+      "period": "month7",
+      "capW": 400000,
+      "peakW": 486720,
+      "bestW": 312139,
+      "singleWh": 22821.052631578947,
+      "episodeWh": 42694.73684210526,
+      "longestWh": 17378.947368421053,
+      "target": {
+        "kind": "finite",
+        "ticks": 1622400000,
+        "needWh": 42694.73684210526,
+        "start": 513,
+        "length": 3
+      },
+      "singleAchievedW": 434639,
+      "episodeAchievedW": 400000,
+      "longestAchievedW": 444980
+    },
+    {
+      "period": "month7",
+      "capW": 420000,
+      "peakW": 486720,
+      "bestW": 312139,
+      "singleWh": 17557.894736842107,
+      "episodeWh": 30526.315789473683,
+      "longestWh": 26905.263157894737,
+      "target": {
+        "kind": "finite",
+        "ticks": 1160000000,
+        "needWh": 30526.315789473683,
+        "start": 418,
+        "length": 2
+      },
+      "singleAchievedW": 444640,
+      "episodeAchievedW": 419999,
+      "longestAchievedW": 426879
+    },
+    {
+      "period": "month7",
+      "capW": 460000,
+      "peakW": 486720,
+      "bestW": 312139,
+      "singleWh": 7031.578947368421,
+      "episodeWh": 9473.684210526315,
+      "longestWh": 9473.684210526315,
+      "target": {
+        "kind": "finite",
+        "ticks": 360000000,
+        "needWh": 9473.684210526315,
+        "start": 418,
+        "length": 2
+      },
+      "singleAchievedW": 464640,
+      "episodeAchievedW": 460000,
+      "longestAchievedW": 460000
+    },
+    {
+      "period": "month8",
+      "capW": 380000,
+      "peakW": 534800,
+      "bestW": 307610,
+      "singleWh": 40736.84210526316,
+      "episodeWh": 101947.36842105263,
+      "longestWh": 101947.36842105263,
+      "target": {
+        "kind": "finite",
+        "ticks": 5469497000,
+        "needWh": 143934.13157894736,
+        "start": 917,
+        "length": 14
+      },
+      "singleAchievedW": 426240,
+      "episodeAchievedW": 391808,
+      "longestAchievedW": 391808
+    },
+    {
+      "period": "month8",
+      "capW": 400000,
+      "peakW": 534800,
+      "bestW": 307610,
+      "singleWh": 35473.68421052631,
+      "episodeWh": 70368.42105263157,
+      "longestWh": 70368.42105263157,
+      "target": {
+        "kind": "finite",
+        "ticks": 2766997000,
+        "needWh": 72815.71052631579,
+        "start": 917,
+        "length": 14
+      },
+      "singleAchievedW": 436240,
+      "episodeAchievedW": 400689,
+      "longestAchievedW": 400689
+    },
+    {
+      "period": "month8",
+      "capW": 420000,
+      "peakW": 534800,
+      "bestW": 307610,
+      "singleWh": 30210.526315789473,
+      "episodeWh": 44021.05263157895,
+      "longestWh": 31715.78947368421,
+      "target": {
+        "kind": "finite",
+        "ticks": 1672800000,
+        "needWh": 44021.05263157895,
+        "start": 1867,
+        "length": 2
+      },
+      "singleAchievedW": 446240,
+      "episodeAchievedW": 419999,
+      "longestAchievedW": 443380
+    },
+    {
+      "period": "month8",
+      "capW": 460000,
+      "peakW": 534800,
+      "bestW": 307610,
+      "singleWh": 19684.21052631579,
+      "episodeWh": 22968.42105263158,
+      "longestWh": 22968.42105263158,
+      "target": {
+        "kind": "finite",
+        "ticks": 872800000,
+        "needWh": 22968.42105263158,
+        "start": 1867,
+        "length": 2
+      },
+      "singleAchievedW": 466239,
+      "episodeAchievedW": 459999,
+      "longestAchievedW": 459999
+    },
+    {
+      "period": "month9",
+      "capW": 380000,
+      "peakW": 510480,
+      "bestW": 299205,
+      "singleWh": 34336.84210526316,
+      "episodeWh": 91021.05263157895,
+      "longestWh": 91021.05263157895,
+      "target": {
+        "kind": "finite",
+        "ticks": 6525090000,
+        "needWh": 171712.8947368421,
+        "start": 1590,
+        "length": 13
+      },
+      "singleAchievedW": 432920,
+      "episodeAchievedW": 404026,
+      "longestAchievedW": 404026
+    },
+    {
+      "period": "month9",
+      "capW": 400000,
+      "peakW": 510480,
+      "bestW": 299205,
+      "singleWh": 29073.684210526317,
+      "episodeWh": 57757.89473684211,
+      "longestWh": 57757.89473684211,
+      "target": {
+        "kind": "finite",
+        "ticks": 3967678000,
+        "needWh": 104412.57894736843,
+        "start": 1590,
+        "length": 13
+      },
+      "singleAchievedW": 442920,
+      "episodeAchievedW": 414050,
+      "longestAchievedW": 414050
+    },
+    {
+      "period": "month9",
+      "capW": 420000,
+      "peakW": 510480,
+      "bestW": 299205,
+      "singleWh": 23810.526315789473,
+      "episodeWh": 41136.84210526316,
+      "longestWh": 12663.157894736842,
+      "target": {
+        "kind": "finite",
+        "ticks": 1563200000,
+        "needWh": 41136.84210526316,
+        "start": 2552,
+        "length": 2
+      },
+      "singleAchievedW": 452920,
+      "episodeAchievedW": 420000,
+      "longestAchievedW": 474099
+    },
+    {
+      "period": "month9",
+      "capW": 460000,
+      "peakW": 510480,
+      "bestW": 299205,
+      "singleWh": 13284.21052631579,
+      "episodeWh": 20084.21052631579,
+      "longestWh": 20084.21052631579,
+      "target": {
+        "kind": "finite",
+        "ticks": 763200000,
+        "needWh": 20084.21052631579,
+        "start": 2552,
+        "length": 2
+      },
+      "singleAchievedW": 472919,
+      "episodeAchievedW": 459999,
+      "longestAchievedW": 459999
+    },
+    {
+      "period": "month10",
+      "capW": 380000,
+      "peakW": 557720,
+      "bestW": 321772,
+      "singleWh": 46768.42105263158,
+      "episodeWh": 129778.94736842105,
+      "longestWh": 129778.94736842105,
+      "target": {
+        "kind": "finite",
+        "ticks": 8096641000,
+        "needWh": 213069.5,
+        "start": 993,
+        "length": 15
+      },
+      "singleAchievedW": 457993,
+      "episodeAchievedW": 402882,
+      "longestAchievedW": 402882
+    },
+    {
+      "period": "month10",
+      "capW": 400000,
+      "peakW": 557720,
+      "bestW": 321772,
+      "singleWh": 41505.26315789474,
+      "episodeWh": 99315.78947368421,
+      "longestWh": 64315.78947368421,
+      "target": {
+        "kind": "finite",
+        "ticks": 5268944000,
+        "needWh": 138656.42105263157,
+        "start": 993,
+        "length": 12
+      },
+      "singleAchievedW": 464884,
+      "episodeAchievedW": 412872,
+      "longestAchievedW": 435680
+    },
+    {
+      "period": "month10",
+      "capW": 420000,
+      "peakW": 557720,
+      "bestW": 321772,
+      "singleWh": 36242.10526315789,
+      "episodeWh": 78263.15789473684,
+      "longestWh": 78263.15789473684,
+      "target": {
+        "kind": "finite",
+        "ticks": 2974000000,
+        "needWh": 78263.15789473684,
+        "start": 993,
+        "length": 4
+      },
+      "singleAchievedW": 471774,
+      "episodeAchievedW": 420000,
+      "longestAchievedW": 420000
+    },
+    {
+      "period": "month10",
+      "capW": 460000,
+      "peakW": 557720,
+      "bestW": 321772,
+      "singleWh": 25715.78947368421,
+      "episodeWh": 26305.263157894737,
+      "longestWh": 26305.263157894737,
+      "target": {
+        "kind": "finite",
+        "ticks": 1718963000,
+        "needWh": 45235.86842105263,
+        "start": 994,
+        "length": 3
+      },
+      "singleAchievedW": 485556,
+      "episodeAchievedW": 484784,
+      "longestAchievedW": 484784
+    },
+    {
+      "period": "month11",
+      "capW": 380000,
+      "peakW": 628720,
+      "bestW": 378720,
+      "singleWh": 65452.63157894737,
+      "episodeWh": 407305.2631578947,
+      "longestWh": 407305.2631578947,
+      "target": {
+        "kind": "finite",
+        "ticks": 15477600000,
+        "needWh": 407305.2631578947,
+        "start": 2049,
+        "length": 13
+      },
+      "singleAchievedW": 505555,
+      "episodeAchievedW": 380000,
+      "longestAchievedW": 380000
+    },
+    {
+      "period": "month11",
+      "capW": 400000,
+      "peakW": 628720,
+      "bestW": 378720,
+      "singleWh": 60189.47368421053,
+      "episodeWh": 342442.1052631579,
+      "longestWh": 342442.1052631579,
+      "target": {
+        "kind": "finite",
+        "ticks": 13012800000,
+        "needWh": 342442.1052631579,
+        "start": 2049,
+        "length": 12
+      },
+      "singleAchievedW": 509634,
+      "episodeAchievedW": 400000,
+      "longestAchievedW": 400000
+    },
+    {
+      "period": "month11",
+      "capW": 420000,
+      "peakW": 628720,
+      "bestW": 378720,
+      "singleWh": 54926.31578947369,
+      "episodeWh": 220652.63157894736,
+      "longestWh": 220652.63157894736,
+      "target": {
+        "kind": "finite",
+        "ticks": 10759450000,
+        "needWh": 283143.4210526316,
+        "start": 2050,
+        "length": 11
+      },
+      "singleAchievedW": 513713,
+      "episodeAchievedW": 441781,
+      "longestAchievedW": 441781
+    },
+    {
+      "period": "month11",
+      "capW": 460000,
+      "peakW": 628720,
+      "bestW": 378720,
+      "singleWh": 44400,
+      "episodeWh": 143168.42105263157,
+      "longestWh": 143168.42105263157,
+      "target": {
+        "kind": "finite",
+        "ticks": 6402857000,
+        "needWh": 168496.23684210525,
+        "start": 2050,
+        "length": 11
+      },
+      "singleAchievedW": 521873,
+      "episodeAchievedW": 468908,
+      "longestAchievedW": 468908
+    },
+    {
+      "period": "month12",
+      "capW": 380000,
+      "peakW": 596720,
+      "bestW": 346720,
+      "singleWh": 57031.57894736842,
+      "episodeWh": 284631.5789473684,
+      "longestWh": 284631.5789473684,
+      "target": {
+        "kind": "finite",
+        "ticks": 11488846000,
+        "needWh": 302338.05263157893,
+        "start": 1781,
+        "length": 12
+      },
+      "singleAchievedW": 476383,
+      "episodeAchievedW": 385653,
+      "longestAchievedW": 385653
+    },
+    {
+      "period": "month12",
+      "capW": 400000,
+      "peakW": 596720,
+      "bestW": 346720,
+      "singleWh": 51768.42105263158,
+      "episodeWh": 234073.68421052632,
+      "longestWh": 234073.68421052632,
+      "target": {
+        "kind": "finite",
+        "ticks": 9116029000,
+        "needWh": 239895.5,
+        "start": 1781,
+        "length": 12
+      },
+      "singleAchievedW": 478705,
+      "episodeAchievedW": 401874,
+      "longestAchievedW": 401874
+    },
+    {
+      "period": "month12",
+      "capW": 420000,
+      "peakW": 596720,
+      "bestW": 346720,
+      "singleWh": 46505.26315789474,
+      "episodeWh": 101600,
+      "longestWh": 101600,
+      "target": {
+        "kind": "finite",
+        "ticks": 7108918000,
+        "needWh": 187076.7894736842,
+        "start": 1784,
+        "length": 9
+      },
+      "singleAchievedW": 481028,
+      "episodeAchievedW": 456869,
+      "longestAchievedW": 456869
+    },
+    {
+      "period": "month12",
+      "capW": 460000,
+      "peakW": 596720,
+      "bestW": 346720,
+      "singleWh": 35978.94736842105,
+      "episodeWh": 46810.52631578947,
+      "longestWh": 46810.52631578947,
+      "target": {
+        "kind": "finite",
+        "ticks": 3585046000,
+        "needWh": 94343.31578947368,
+        "start": 1784,
+        "length": 9
+      },
+      "singleAchievedW": 485674,
+      "episodeAchievedW": 480894,
+      "longestAchievedW": 480894
+    }
+  ]
+}

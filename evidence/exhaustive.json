@@ -1,0 +1,31 @@
+{
+  "seed": 918211,
+  "pairs": 2601,
+  "cases": 26010,
+  "finite": 12132,
+  "power": 7931,
+  "balance": 5947,
+  "wrapped": 325,
+  "boundaries": [
+    {
+      "chargePct": 50,
+      "dischargePct": 50,
+      "bestW": 4886157
+    },
+    {
+      "chargePct": 51,
+      "dischargePct": 93,
+      "bestW": 4788252
+    },
+    {
+      "chargePct": 99,
+      "dischargePct": 100,
+      "bestW": 4772314
+    },
+    {
+      "chargePct": 100,
+      "dischargePct": 100,
+      "bestW": 4772314
+    }
+  ]
+}

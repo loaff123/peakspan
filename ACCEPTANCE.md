@@ -1,0 +1,9 @@
+# Verification plan
+
+Fixed before running the sizing solver. Only historical, repeating quarter-hour net consumption, no on-site generation model, exports, forecast or bill optimization.
+
+1. Check all 35,040 UCI 851 rows, source checksum, 96 readings per labelled day, clock pattern and total Wh. Quantify the effect of sorting same-date midnight first. Interpret Usage_kWh as interval energy. This assumption needs to stay visible.
+2. Compute the smallest feasible grid limit in whole watts, minimum usable DC Wh for a specified limit, and a limiting contiguous interval or physical blocker. Require cyclic closure, exact state updates and a certificate that one watt less cannot work. No free starting energy. Verify the output afresh, including a tampered interval and closure. Reject gaps, wrong units and bad inputs.
+3. Compare maximum single-step and longest uninterrupted deficit episode estimates against exact sizing. Use identical quarter-hour inputs, efficiencies and power limits, year and twelve months separately. Main scenario 250 kW symmetric AC power, 500 kWh usable DC capacity, 95 percent each way, 400 kW requested grid limit. Also sweep 380, 420 and 460 kW. Require one strict underestimate and disclose ties. Solve each trace as its own cycle.
+4. Independently check at least 250 seeded short traces and three public weeks via linear programming. Check both peak rounded up to watts and fixed-limit capacity within 0.001 Wh, including infeasibility. Stress a full year on one logical CPU, five trials. Median planning under 2 seconds, peak process RSS under 256 MiB. Time baselines separately.
+5. Verify the CLI, bilingual static site on a project subpath, local file handling, keyboard and viewport behavior, CSV download and console. Clean rebuild, test from archive and perform separate implementation and product review. Deployment requires independent live verification.

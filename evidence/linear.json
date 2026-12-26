@@ -1,0 +1,30 @@
+{
+  "seed": 913827,
+  "scipy": "1.17.0",
+  "numpy": "2.3.5",
+  "tolerance": 1e-06,
+  "cases": 331,
+  "matched": 331,
+  "lp_runs": 662,
+  "distinct_loads": 331,
+  "fixed_cap_infeasible": 104,
+  "negative_controls_rejected": 5,
+  "weeks": {
+    "2018-01-01": {
+      "capW": 471872,
+      "bestW": 417395,
+      "needWh": 72958.32173913042
+    },
+    "2018-04-02": {
+      "capW": 367616,
+      "bestW": 319190,
+      "needWh": 84286.45217391303
+    },
+    "2018-10-01": {
+      "capW": 411712,
+      "bestW": 314640,
+      "needWh": 43189.13043478261
+    }
+  },
+  "worst_abs_capacity_error_Wh": 1.4551915228366852e-11
+}
